@@ -1,5 +1,7 @@
 # Rise Academy — Education Landing Page
 
+**Live demo:** [Rise Academy demo](https://rise-academy.onrender.com/)
+
 Rise Academy is a responsive landing-page project for an education business, presenting its learning offering and directing prospective students or parents toward enquiry and contact flows.
 
 ## Technology
