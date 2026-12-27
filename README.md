@@ -66,4 +66,4 @@ public/         Static files and HTML template
 
 ## License
 
-See the repository's license file for the applicable terms.
+A license file is not currently included in this repository. Confirm the rights to the inherited source, imagery, fonts, and other assets before redistributing or reusing them.
