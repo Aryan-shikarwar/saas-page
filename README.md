@@ -1,89 +1,69 @@
-# Rise Academy: Transforming Education from Offline to Online
+# Rise Academy — Education Landing Page
 
-![image](https://github.com/user-attachments/assets/839e2822-b82c-4d72-8a85-b52a598d59d4)
+Rise Academy is a landing-page project for a tuition or coaching centre moving from an offline-first model towards online learning. It presents the academy, its courses, the reasons to learn online, and ways for prospective students or parents to get in touch.
 
+![Rise Academy preview](https://github.com/user-attachments/assets/839e2822-b82c-4d72-8a85-b52a598d59d4)
 
-Rise Academy is a modern and dynamic landing page designed to help offline tuition classes transition to online education. Built with **Next.js** and enhanced with **GSAP (GreenSock Animation Platform)**, this landing page offers a visually engaging and interactive experience for potential students and parents. Showcase your academy's offerings, highlight the benefits of online learning, and attract more enrollments with this sleek and responsive design.
+## Page sections
 
----
+The page is organised around the information a student or parent would look for:
 
-## Features ✨
+- **Hero:** Introduces the academy and provides the main call to action.
+- **About:** Gives visitors context about the academy.
+- **Courses:** Presents the available learning options.
+- **Achievements and testimonials:** Adds supporting information and student feedback.
+- **Benefits:** Explains the online-learning offering.
+- **Contact:** Provides a way to make an enquiry.
 
-- **Interactive Animations**: Smooth and captivating animations powered by **GSAP**.
-- **Responsive Design**: Optimized for all devices (desktop, tablet, and mobile).
-- **Sections**:
-  - **Hero Section**: A compelling introduction with a call-to-action.
-  - **About Us**: Highlight the academy's mission and vision.
-  - **Courses**: Showcase available courses and their benefits.
-  - **Testimonials**: Display feedback from students and parents.
-  - **Features**: Highlight the advantages of online learning.
-  - **Contact**: Easy-to-use contact form and details for inquiries.
-- **Modern UI**: Clean and professional design for a great user experience.
+GSAP is used for motion and scroll-based presentation. The project also includes responsive layout and carousel-related dependencies.
 
----
+## Tech stack
 
-## Technologies Used 🛠️
+- React 18
+- React Router
+- GSAP
+- Sass
+- React Slick and Slick Carousel
+- Locomotive Scroll
+- Create React App (`react-scripts`)
 
-- **Frontend Framework**: Next.js
-- **Animations**: GSAP (GreenSock Animation Platform)
-- **Styling**: CSS Modules or Tailwind CSS (if used)
-- **Development Tools**: npm, Render (for deployment)
+## Run locally
 
----
+You will need Node.js and npm.
 
-## Installation 🚀
+```bash
+git clone https://github.com/Aryan-shikarwar/saas-page.git
+cd saas-page
+npm install
+npm start
+```
 
-Follow these steps to set up the Rise Academy landing page locally:
+The development server opens at [http://localhost:3000](http://localhost:3000).
 
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/alvin-dotcom/rise-academy-landingpage-saas.git
-   cd rise-academy
-   ```
+## Available scripts
 
-2. **Install Dependencies**:
-   ```bash
-   npm install
-   ```
+```bash
+npm start
+npm run build
+npm test
+```
 
-3. **Run the Development Server**:
-   ```bash
-   npm run dev
-   ```
+- `npm start` starts the local development server.
+- `npm run build` creates an optimised production build.
+- `npm test` runs the project's test runner.
 
-4. **Open the App**:
-   Visit `http://localhost:3000` in your browser to view the landing page.
+## Project structure
 
----
+```text
+src/
+  components/   Page sections and shared interface components
+  hooks/        Reusable React hooks
+  img/          Image assets
+  utils/        Shared utility code
+  index.js      React application entry point
+public/         Static files and HTML template
+```
 
-## Usage 🎓
+## License
 
-1. **Navigate the Page**:
-   - Scroll through the sections to explore the academy's offerings.
-   - Use the navigation menu to jump to specific sections.
-
-2. **View Courses**:
-   - Browse the available courses and their details.
-
-3. **Contact the Academy**:
-   - Fill out the contact form or use the provided contact details to get in touch.
-
----
-
-## License 📜
-
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
----
-
-## Contact 📩
-
-For questions, feedback, or collaboration opportunities, feel free to reach out:
-
-- **Email**: [michaelalvinalbert@gmail.com](mailto:michaelalvinalbert@gmail.com)
-- **GitHub**: [alvin-dotcom](https://github.com/alvin-dotcom)
-
----
-
-
-Thank you for checking out **Rise Academy**! We hope this landing page helps your academy make a smooth transition to online education and attract more students.
+See the repository's license file for the applicable terms.
